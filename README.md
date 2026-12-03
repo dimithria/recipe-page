@@ -23,7 +23,7 @@ O layout usa uma imagem de destaque, cores inspiradas no tema da receita e as fo
 
 - HTML5
 - CSS3
-- Google Fonts: Outfit e Young Serif
+- Fontes locais: Outfit e Young Serif
 
 ## Como visualizar
 
