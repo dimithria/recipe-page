@@ -6,8 +6,6 @@
 
 Uma página simples e responsiva para apresentar uma receita de omelete. O projeto foi desenvolvido como desafio do [Frontend Mentor](https://www.frontendmentor.io/), com foco em estruturação semântica e estilização com HTML e CSS.
 
-![Prévia do desafio Recipe Page](./preview.jpg)
-
 ## Sobre o projeto
 
 A página reúne as informações necessárias para preparar uma omelete:
