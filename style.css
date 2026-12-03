@@ -1,7 +1,19 @@
-/*google fonts*/
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap');
+@font-face {
+    font-family: 'Outfit';
+    src: url('./assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
 
-/**/
+@font-face {
+    font-family: 'Young Serif';
+    src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 :root {
     /*primarias*/
     --nutmeg: hsl(14, 45%, 36%);
@@ -45,7 +57,7 @@ body {
     margin: 4rem auto;
     padding: 2.5rem;
     background-color: var(--white);
-    border-radius: 1.5 rem;
+    border-radius: 1.5rem;
     box-shadow: 0 1.5rem 2.5rem hsla(24, 5%, 18%, 0.15);
 }
 
@@ -160,16 +172,23 @@ li strong {
 }
 
 /**/
+.nutrition th,
 .nutrition td {
     padding: 0.85rem 1.5rem;
     border-bottom: 1px solid var(--light-grey);
 }
 
+.nutrition th {
+    font-weight: 400;
+    text-align: left;
+}
+
+.nutrition tr:last-child th,
 .nutrition tr:last-child td {
     border-bottom: none;
 }
 
-.nutrition td:first-child {
+.nutrition th:first-child {
     color: var(--wenge-brown);
 }
 
@@ -199,7 +218,7 @@ li strong {
         box-shadow: none;
     }
 
-    .recipe__image {
+    .recipe__img {
         border-radius: 0;
         margin-bottom: 2rem;
     }
